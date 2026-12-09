@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="app.CalculatorController" spacing="10" alignment="CENTER" style="-fx-padding: 10;">
+    <TextField fx:id="display" editable="false" alignment="CENTER_RIGHT" style="-fx-font-size: 20px;"/>
+    <GridPane hgap="5" vgap="5">
+        <Button text="7" onAction="#handleDigit" GridPane.rowIndex="0" GridPane.columnIndex="0" maxWidth="Infinity"/>
+        <Button text="8" onAction="#handleDigit" GridPane.rowIndex="0" GridPane.columnIndex="1" maxWidth="Infinity"/>
+        <Button text="9" onAction="#handleDigit" GridPane.rowIndex="0" GridPane.columnIndex="2" maxWidth="Infinity"/>
+        <Button text="/" onAction="#handleOperator" GridPane.rowIndex="0" GridPane.columnIndex="3" maxWidth="Infinity"/>
+
+        <Button text="4" onAction="#handleDigit" GridPane.rowIndex="1" GridPane.columnIndex="0" maxWidth="Infinity"/>
+        <Button text="5" onAction="#handleDigit" GridPane.rowIndex="1" GridPane.columnIndex="1" maxWidth="Infinity"/>
+        <Button text="6" onAction="#handleDigit" GridPane.rowIndex="1" GridPane.columnIndex="2" maxWidth="Infinity"/>
+        <Button text="*" onAction="#handleOperator" GridPane.rowIndex="1" GridPane.columnIndex="3" maxWidth="Infinity"/>
+
+        <Button text="1" onAction="#handleDigit" GridPane.rowIndex="2" GridPane.columnIndex="0" maxWidth="Infinity"/>
+        <Button text="2" onAction="#handleDigit" GridPane.rowIndex="2" GridPane.columnIndex="1" maxWidth="Infinity"/>
+        <Button text="3" onAction="#handleDigit" GridPane.rowIndex="2" GridPane.columnIndex="2" maxWidth="Infinity"/>
+        <Button text="-" onAction="#handleOperator" GridPane.rowIndex="2" GridPane.columnIndex="3" maxWidth="Infinity"/>
+
+        <Button text="0" onAction="#handleDigit" GridPane.rowIndex="3" GridPane.columnIndex="0" maxWidth="Infinity"/>
+        <Button text="." onAction="#handleDigit" GridPane.rowIndex="3" GridPane.columnIndex="1" maxWidth="Infinity"/>
+        <Button text="=" onAction="#handleEquals" GridPane.rowIndex="3" GridPane.columnIndex="2" maxWidth="Infinity"/>
+        <Button text="+" onAction="#handleOperator" GridPane.rowIndex="3" GridPane.columnIndex="3" maxWidth="Infinity"/>
+    </GridPane>
+    <Button text="C" onAction="#handleClear" maxWidth="Infinity"/>
+</VBox>
